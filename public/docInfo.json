@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "image": "../src/assets/ayesha-rahman.bak.jpg",
+    "name": "Dr. Ayesha Rahman",
+    "education": "MBBS, FCPS (Medicine)",
+    "speciality": "Internal Medicine",
+    "experience": "12+ years experience",
+    "registration_number": "BMDC-10234",
+    "employer": "Green Life Medical College Hospital",
+    "compassion_fee": 800,
+    "availability": {
+      "status": "Available",
+      "days": ["Sunday", "Monday", "Wednesday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 2,
+    "image": "../src/assets/arif-chowdhury.bak.jpg",
+    "name": "Dr. Arif Chowdhury",
+    "education": "MBBS, MS (Orthopedics)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "15+ years experience",
+    "registration_number": "BMDC-11256",
+    "employer": "United Care Orthopedic Center",
+    "compassion_fee": 1200,
+    "availability": {
+      "status": "Available",
+      "days": ["Monday", "Tuesday", "Thursday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 3,
+    "image": "../src/assets/nusrat-hossain.bak.jpg",
+    "name": "Dr. Nusrat Hossain",
+    "education": "MBBS, DGO, FCPS (Gynecology)",
+    "speciality": "Gynecology & Obstetrics",
+    "experience": "10+ years experience",
+    "registration_number": "BMDC-13478",
+    "employer": "MotherCare Women’s Hospital",
+    "compassion_fee": 900,
+    "availability": {
+      "status": "Not Available",
+      "days": []
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 4,
+    "image": "../src/assets/mahmudul-hasan.bak.jpg",
+    "name": "Dr. Mahmudul Hasan",
+    "education": "MBBS, MD (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "18+ years experience",
+    "registration_number": "BMDC-12089",
+    "employer": "National Heart & Vascular Institute",
+    "compassion_fee": 1500,
+    "availability": {
+      "status": "Available",
+      "days": ["Sunday", "Tuesday", "Friday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 5,
+    "image": "../src/assets/samira-akter.bak.jpg",
+    "name": "Dr. Samira Akter",
+    "education": "MBBS, MD (Neurology)",
+    "speciality": "Neurologist",
+    "experience": "9+ years experience",
+    "registration_number": "BMDC-14056",
+    "employer": "NeuroCare Specialized Hospital",
+    "compassion_fee": 1100,
+    "availability": {
+      "status": "Not Available",
+      "days": []
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 6,
+    "image": "../src/assets/imran-karim.bak.jpg",
+    "name": "Dr. Imran Karim",
+    "education": "MBBS, MS (ENT)",
+    "speciality": "ENT Specialist",
+    "experience": "13+ years experience",
+    "registration_number": "BMDC-12690",
+    "employer": "Sound & Voice ENT Hospital",
+    "compassion_fee": 900,
+    "availability": {
+      "status": "Available",
+      "days": ["Monday", "Wednesday", "Saturday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 7,
+    "image": "../src/assets/farzana-ahmed.bak.jpg",
+    "name": "Dr. Farzana Ahmed",
+    "education": "MBBS, FCPS (Dermatology)",
+    "speciality": "Dermatologist",
+    "experience": "11+ years experience",
+    "registration_number": "BMDC-11874",
+    "employer": "SkinGlow Dermatology Center",
+    "compassion_fee": 1000,
+    "availability": {
+      "status": "Available",
+      "days": ["Sunday", "Thursday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 8,
+    "image": "../src/assets/tanvir-alam.bak.jpg",
+    "name": "Dr. Tanvir Alam",
+    "education": "MBBS, FCPS (Surgery)",
+    "speciality": "General Surgeon",
+    "experience": "14+ years experience",
+    "registration_number": "BMDC-10723",
+    "employer": "City General Hospital",
+    "compassion_fee": 1200,
+    "availability": {
+      "status": "Available",
+      "days": ["Tuesday", "Thursday", "Saturday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 9,
+    "image": "../src/assets/rupa-das.bak.jpg",
+    "name": "Dr. Rupa Das",
+    "education": "MBBS, MD (Pediatrics)",
+    "speciality": "Child Specialist",
+    "experience": "8+ years experience",
+    "registration_number": "BMDC-14982",
+    "employer": "Happy Kids Children’s Hospital",
+    "compassion_fee": 700,
+    "availability": {
+      "status": "Not Available",
+      "days": []
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 10,
+    "image": "../src/assets/ziaur-rahman.bak.jpg",
+    "name": "Dr. Ziaur Rahman",
+    "education": "MBBS, MD (Nephrology)",
+    "speciality": "Kidney Specialist",
+    "experience": "16+ years experience",
+    "registration_number": "BMDC-11547",
+    "employer": "Renal Care & Dialysis Center",
+    "compassion_fee": 1400,
+    "availability": {
+      "status": "Available",
+      "days": ["Monday", "Wednesday", "Friday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 11,
+    "image": "../src/assets/nilufa-khan.bak.jpg",
+    "name": "Dr. Nilufa Khan",
+    "education": "MBBS, MS (Ophthalmology)",
+    "speciality": "Eye Specialist",
+    "experience": "10+ years experience",
+    "registration_number": "BMDC-13004",
+    "employer": "Vision Plus Eye Hospital",
+    "compassion_fee": 800,
+    "availability": {
+      "status": "Available",
+      "days": ["Sunday", "Tuesday"]
+    },
+    "view_details": "View Details"
+  },
+  {
+    "id": 12,
+    "image": "../src/assets/rafiq-islam.bak.jpg",
+    "name": "Dr. Rafiq Islam",
+    "education": "MBBS, FCPS (Psychiatry)",
+    "speciality": "Psychiatrist",
+    "experience": "17+ years experience",
+    "registration_number": "BMDC-11009",
+    "employer": "MindCare Mental Health Institute",
+    "compassion_fee": 1000,
+    "availability": {
+      "status": "Not Available",
+      "days": []
+    },
+    "view_details": "View Details"
+  }
+]

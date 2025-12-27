@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Total Doctors",
+    "value": "199+",
+    "icon": "../src/assets/success-doctor.png"
+  },
+  {
+    "label": "Total Reviews",
+    "value": "467+",
+    "icon": "../src/assets/success-review.png"
+  },
+  {
+    "label": "Patients",
+    "value": "1900+",
+    "icon": "../src/assets/success-patients.png"
+  },
+  {
+    "label": "Total Staffs",
+    "value": "300+",
+    "icon" : "../src/assets/success-staffs.png"
+  }
+]

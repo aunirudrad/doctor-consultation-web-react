@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+    background-color: #EFEFEF;
+}
+
+.active {
+    border-bottom: 3px solid blue;
+    color: blue;
+    
+}
+
